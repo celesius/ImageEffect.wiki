@@ -1,2 +1,2 @@
 Welcome to the ImageEffect wiki!
-![Screen recode](ImageEffect/ImageEffect/ScreenShot/ImageEffect.gif)
+![Screen recode](https://github.com/celesius/ImageEffect/blob/master/ImageEffect/ScreenShot/ImageEffect.gif)
